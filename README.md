@@ -190,5 +190,39 @@ flowchart TD
     style D fill:#0984E3,color:#fff
     style H fill:#E84393,color:#fff
 ```
+## 🛠️ TOOLS & TECHNOLOGIES
+
+<table align="center">
+<tr>
+<th>Technology</th>
+<th>Purpose</th>
+</tr>
+
+<tr>
+<td>📗 Microsoft Excel</td>
+<td>Data Management & Analysis</td>
+</tr>
+
+<tr>
+<td>🧮 Excel Formulas</td>
+<td>Calculations & Data Processing</td>
+</tr>
+
+<tr>
+<td>📊 Excel Functions</td>
+<td>Data Analysis & Information Retrieval</td>
+</tr>
+
+<tr>
+<td>🔄 Dynamic References</td>
+<td>Dynamic Range Management</td>
+</tr>
+
+<tr>
+<td>🐙 GitHub</td>
+<td>Project Documentation & Version Control</td>
+</tr>
+</table>
+
 
   

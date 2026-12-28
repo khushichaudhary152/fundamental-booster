@@ -1,5 +1,9 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF00CC,25:3333FF,50:00C9FF,75:00D084,100:FFD700&height=250&section=header&text=FUNDAMENTAL%20BOOSTER&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&stroke=FFFFFF&strokeWidth=2&desc=✦%20EXCEL%20PRACTICAL%20PROJECT%20✦&descSize=23&descColor=FFFFFF&descAlignY=65" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,30:2575FC,65:00C9A7,100:FFD166&height=250&section=header&text=📊%20FUNDAMENTAL%20BOOSTER&fontSize=43&fontColor=FFF7D6&fontAlignY=38&animation=twinkling&desc=✨%20EXCEL%20PRACTICAL%20PROJECT%20✨&descSize=21&descColor=FFFFFF&descAlignY=60" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Verdana&weight=900&size=20&pause=800&color=00C9A7&center=true&vCenter=true&width=700&lines=🚀+Learn+Excel+with+Practical+Projects;📈+Explore+Formulas+%26+Functions;💡+Analyze+Data+Like+a+Pro" />
+
 </div>
 
 ## ✨ PROJECT OVERVIEW
@@ -225,4 +229,39 @@ flowchart TD
 </table>
 
 
-  
+
+## 📸 PROJECT SCREENSHOTS
+
+### 1)🎓 Student Table
+
+<img width="1852" height="277" alt="student table" src="https://github.com/user-attachments/assets/22867dbd-d0c0-4ce0-b136-678bed5c06af" />
+
+  ### 2)🛒 Sales Table
+
+ <img width="1632" height="471" alt="sales table" src="https://github.com/user-attachments/assets/60a38970-0963-4017-9e5d-d91ddebe2e49" />
+
+ ### 3)👨‍💼 Employee Table
+ 
+<img width="1792" height="376" alt="employee table" src="https://github.com/user-attachments/assets/b17769f8-891f-41b4-ae04-e8e366e1c69a" />
+
+## 🎥 PROJECT DEMONSTRATION
+
+### ▶️ Excel Project Walkthrough
+
+
+## ⭐ REVIEW THIS PROJECT
+
+<p align="center">
+  <a href="YOUR-GITHUB-REPOSITORY-LINK" style="text-decoration:none;">
+    <span>☆ ☆ ☆ ☆ ☆</span>
+  </a>
+</p>
+
+## 👩‍💻 AUTHOR
+
+**Khushi Chaudhary**
+
+🎓 Computer Engineering Student  
+💻 Interested in Excel, Data Analysis & Technology
+
+⭐ Made with passion and dedication.

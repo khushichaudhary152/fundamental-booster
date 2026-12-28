@@ -1,7 +1,7 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,30:2575FC,65:00C9A7,100:FFD166&height=250&section=header&text=📊%20FUNDAMENTAL%20BOOSTER&fontSize=43&fontColor=FFF7D6&fontAlignY=38&animation=twinkling&desc=✨%20EXCEL%20PRACTICAL%20PROJECT%20✨&descSize=21&descColor=FFFFFF&descAlignY=60" />
-
+<img width="100%" src="./ticker.svg" alt="Excel Project highlights" />
 
   
 </div>
@@ -249,13 +249,6 @@ flowchart TD
 ### ▶️ Excel Project Walkthrough
 
 
-## ⭐ REVIEW THIS PROJECT
-
-<p align="center">
-  <a href="YOUR-GITHUB-REPOSITORY-LINK" style="text-decoration:none;">
-    <span>☆ ☆ ☆ ☆ ☆</span>
-  </a>
-</p>
 
 ## 👩‍💻 AUTHOR
 

@@ -167,6 +167,7 @@ flowchart TD
     ```
 ## 3. 👨‍💼 Employee Table workflow
 
+
 ```mermaid
 flowchart TD
     A(["👨‍💼 Employee Data"]) --> B["Employee ID & Personal Details"]

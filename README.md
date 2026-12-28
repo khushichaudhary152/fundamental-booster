@@ -246,7 +246,11 @@ flowchart TD
 
 ## 🎥 PROJECT DEMONSTRATION
 
-### ▶️ Excel Project Walkthrough
+
+
+(https://github.com/user-attachments/assets/fd03612a-b894-4a2f-9ec9-ffb0925af421)
+
+
 
 
 

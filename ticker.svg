@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40">
+  <rect width="900" height="40" rx="8" fill="#6A11CB"/>
+  <text y="26" font-family="Arial" font-size="18" font-weight="bold" fill="#FFF7D6">
+    📊 Excel Formulas • Data Analysis • Data Management • Students | Sales | Employees ✨
+    <animate attributeName="x" from="900" to="-800" dur="15s" repeatCount="indefinite"/>
+  </text>
+</svg>

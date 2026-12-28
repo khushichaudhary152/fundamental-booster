@@ -2,8 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,30:2575FC,65:00C9A7,100:FFD166&height=250&section=header&text=📊%20FUNDAMENTAL%20BOOSTER&fontSize=43&fontColor=FFF7D6&fontAlignY=38&animation=twinkling&desc=✨%20EXCEL%20PRACTICAL%20PROJECT%20✨&descSize=21&descColor=FFFFFF&descAlignY=60" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Verdana&weight=900&size=20&pause=800&color=00C9A7&center=true&vCenter=true&width=700&lines=🚀+Learn+Excel+with+Practical+Projects;📈+Explore+Formulas+%26+Functions;💡+Analyze+Data+Like+a+Pro" />
 
+  
 </div>
 
 ## ✨ PROJECT OVERVIEW

@@ -165,7 +165,7 @@ flowchart TD
     style D fill:#E84393,color:#fff
     style I fill:#6C5CE7,color:#fff
     ```
-## 3. 👨‍💼 Employee Table Workflow
+## 3. 👨‍💼 Employee Table workflow
 
 ```mermaid
 flowchart TD
